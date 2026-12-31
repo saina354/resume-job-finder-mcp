@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+data/*
+!data/inbox/
+data/inbox/*
+!data/inbox/.gitkeep
